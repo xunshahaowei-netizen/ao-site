@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Japan Pop Culture</title>
+
+<style>
+body {
+  margin:0;
+  font-family:'Sawarabi Mincho', serif;
+}
+
+.big-container {
+  display:flex;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.left-image {
+  flex:1.2;
+  min-width:300px;
+}
+
+.left-image img {
+  width:100%;
+  aspect-ratio:3/2;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.right-content {
+  flex:1;
+  min-width:300px;
+}
+
+/* 動画 */
+.video-box {
+  position:relative;
+  width:100%;
+  padding-top:56.25%;
+  cursor:pointer;
+  border-radius:10px;
+  overflow:hidden;
+  margin-top:10px;
+}
+
+.video-box img,
+.video-box iframe {
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* アコーディオン */
+details {
+  border:1px solid #ccc;
+  border-radius:10px;
+  margin:8px 0;
+  padding:10px;
+  background:#fff;
+}
+
+details[open] {
+  margin:16px 0;
+}
+
+summary {
+  font-size:16px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.text {
+  font-size:14px;
+  line-height:1.8;
+  margin-top:10px;
+}
+
+/* スマホ */
+@media (max-width:768px){
+  .big-container {
+    flex-direction:column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="big-container">
+
+<!-- 左画像 -->
+<div class="left-image">
+<img src="https://lh3.googleusercontent.com/d/1b1GMhbfMcSlSp9dbzebgnMIzrUM-oeFQ">
+</div>
+
+<!-- 右 -->
+<div class="right-content">
+
+<!-- ① -->
+<details>
+<summary>① Hatsune Miku was born here</summary>
+<div class="video-box" onclick="loadVideo(this)" data-id="8Y_1OjHGZx8">
+<img src="https://img.youtube.com/vi/8Y_1OjHGZx8/hqdefault.jpg">
+</div>
+<p class="text">Visit in winter to see stunning snow sculptures and Miku-themed trains!</p>
+<p class="text">Come meet “Snow Miku” and experience the magic of Hokkaido!</p>
+<p class="text">Why not explore the charm of Hokkaido, the birthplace of Hatsune Miku?</p>
+</details>
+
+<!-- ② -->
+<details>
+<summary>② Just like the world of Demon Slayer!</summary>
+<div class="video-box" onclick="loadVideo(this)" data-id="jQ2YmoENm6I">
+<img src="https://img.youtube.com/vi/jQ2YmoENm6I/hqdefault.jpg">
+</div>
+<p class="text">Enjoy traditional shamisen performances, breathtaking Japanese scenery, and relaxing hot springs.</p>
+<p class="text">Step into a world inspired by the Infinity Castle.</p>
+</details>
+
+<!-- ③ -->
+<details>
+<summary>③ Enter the world of Pokémon!</summary>
+<div class="video-box" onclick="loadVideo(this)" data-id="No34HQuKSEg">
+<img src="https://img.youtube.com/vi/No34HQuKSEg/hqdefault.jpg">
+</div>
+<p class="text">The very first permanent Pokémon theme park!</p>
+<p class="text">Step into the world of Pokémon and enjoy exclusive experiences.</p>
+</details>
+
+<!-- ④ -->
+<details>
+<summary>④ Enjoy the magical world of Ghibli</summary>
+<p class="text">Experience the magical world of Studio Ghibli with iconic locations and scenes.</p>
+<p class="text"><a href="https://ghibli-park.jp/" target="_blank">Ghibli Park Official Site</a></p>
+</details>
+
+<!-- ⑤ -->
+<details>
+<summary>⑤ See real ninjas and samurai!</summary>
+<div class="video-box" onclick="loadVideo(this)" data-id="b7ttER_t3FU">
+<img src="https://img.youtube.com/vi/b7ttER_t3FU/hqdefault.jpg">
+</div>
+<p class="text">Experience samurai and ninja culture and step back into the Edo period.</p>
+</details>
+
+<!-- ⑥ -->
+<details>
+<summary>⑥ Adventure through anime and game worlds</summary>
+<div class="video-box" onclick="loadVideo(this)" data-id="dPpdHGUkh_0">
+<img src="https://img.youtube.com/vi/dPpdHGUkh_0/hqdefault.jpg">
+</div>
+<p class="text">Enjoy worlds of anime and games like Naruto, Attack on Titan, and Dragon Quest.</p>
+</details>
+
+<!-- ⑦ -->
+<details>
+<summary>⑦ Attack on Titan started here</summary>
+<p class="text">Visit the birthplace of Attack on Titan and explore real-life locations.</p>
+<p class="text"><a href="https://shingeki-hita.com/index.html" target="_blank">Hita City Official Site</a></p>
+</details>
+
+</div>
+</div>
+
+<script>
+function loadVideo(el){
+  const id = el.dataset.id;
+  el.innerHTML = `<iframe src="https://www.youtube.com/embed/${id}?autoplay=1" frameborder="0" allowfullscreen></iframe>`;
+}
+</script>
+
+</body>
+</html>
